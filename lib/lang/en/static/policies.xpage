@@ -16,8 +16,6 @@
   </div>
 </div>
 
-</form>
-
 <p>Add your policies to: <code><epc:print expr="$config{config_path}" />/lang/en/static/policies.xpage</code></p>
 
 </xpage:body>
