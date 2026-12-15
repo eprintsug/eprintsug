@@ -16,3 +16,4 @@ configure
 install-sh
 missing
 *.swp
+/flavours/pub_lib/inc
